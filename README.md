@@ -24,3 +24,7 @@ Claude Code · Python · TypeScript · Next.js · Electron · FastAPI · Supabas
 ## Background
 
 BBA, University of Baltistan, Skardu (2019–2022) · Urdu, English, Shina
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/muhammad-nadeem-a38226154/)
